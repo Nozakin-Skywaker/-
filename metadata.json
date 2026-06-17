@@ -1,0 +1,6 @@
+{
+  "name": "透明人間のバイト",
+  "description": "姿を隠しながら商品を整理し掃除するステルスアクション。店長に見つからないようバイトをこなせ！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
